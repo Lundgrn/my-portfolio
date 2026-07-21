@@ -1,0 +1,23 @@
+<svg viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ecfdf5"/>
+      <stop offset="100%" stop-color="#d1fae5"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#sky4)"/>
+  <circle cx="120" cy="90" r="50" fill="#34d399" opacity="0.25"/>
+  <circle cx="700" cy="360" r="70" fill="#10b981" opacity="0.2"/>
+  <!-- penguin -->
+  <g transform="translate(150,250)">
+    <ellipse cx="0" cy="60" rx="55" ry="65" fill="#18181b"/>
+    <ellipse cx="0" cy="70" rx="34" ry="48" fill="#f4f4f5"/>
+    <ellipse cx="0" cy="10" rx="34" ry="32" fill="#18181b"/>
+    <ellipse cx="0" cy="14" rx="20" ry="20" fill="#f4f4f5"/>
+    <polygon points="-8,20 8,20 0,34" fill="#f59e0b"/>
+    <ellipse cx="-32" cy="55" rx="10" ry="22" fill="#18181b"/>
+    <ellipse cx="32" cy="55" rx="10" ry="22" fill="#18181b"/>
+    <ellipse cx="-18" cy="122" rx="14" ry="8" fill="#f59e0b"/>
+    <ellipse cx="18" cy="122" rx="14" ry="8" fill="#f59e0b"/>
+  </g>
+</svg>

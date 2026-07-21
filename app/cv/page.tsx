@@ -1,8 +1,11 @@
+import PageBackground from "../components/PageBackground";
+
 export default function CV() {
   return (
-    <main className="min-h-screen bg-zinc-50 px-6 py-16 flex flex-col items-center">
-      <div className="max-w-2xl w-full mb-6">
-        
+    <main className="relative min-h-screen bg-zinc-50 px-6 py-16 flex flex-col items-center">
+      <PageBackground src="/hobbies/linux.svg" alt="Linux" />
+      <div className="relative z-10 max-w-2xl w-full mb-6">
+
           < a href="/"
           className="inline-flex items-center gap-2 text-zinc-600 hover:text-zinc-900 transition-colors text-sm font-medium"
         >
@@ -10,7 +13,7 @@ export default function CV() {
         </a>
       </div>
 
-      <div className="max-w-2xl w-full font-mono text-sm text-zinc-800 bg-white rounded-xl shadow-sm border border-zinc-200 p-8 overflow-x-auto">
+      <div className="relative z-10 max-w-2xl w-full font-mono text-sm text-zinc-800 bg-white rounded-xl shadow-sm border border-zinc-200 p-8 overflow-x-auto">
         <p className="text-zinc-500 mb-4">
           andreas@portfolio:~$ tree cv/
         </p>

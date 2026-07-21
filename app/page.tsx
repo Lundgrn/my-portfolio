@@ -1,7 +1,10 @@
+import HobbyBackground from "./components/HobbyBackground";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-zinc-50 px-6">
-      <div className="max-w-2xl text-center">
+    <main className="relative flex min-h-screen flex-col items-center justify-center bg-zinc-50 px-6">
+      <HobbyBackground />
+      <div className="relative z-10 max-w-2xl text-center -translate-y-48">
         <h1 className="text-4xl sm:text-5xl font-bold mb-4 text-zinc-900">
           Andreas
         </h1>
@@ -17,7 +20,7 @@ export default function Home() {
           >
             About me
           </a>
-          
+
             < a href="/cv"
             className="inline-block rounded-full border border-emerald-400 text-emerald-600 px-6 py-3 font-medium hover:bg-emerald-400 hover:text-zinc-900 transition-colors"
           >

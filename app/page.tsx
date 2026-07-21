@@ -11,13 +11,11 @@ export default function Home() {
           and (usually) fixing it again.
         </p>
         <div className="flex justify-center gap-4">
-          
-            < a href="https://github.com/Lundgrn"
-            target="_blank"
-            rel="noopener noreferrer"
+
+            < a href="/about"
             className="inline-block rounded-full bg-emerald-400 text-zinc-900 px-6 py-3 font-medium hover:bg-emerald-300 transition-colors"
           >
-            View my GitHub
+            About me
           </a>
           
             < a href="/cv"
